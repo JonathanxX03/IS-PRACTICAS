@@ -1,0 +1,12 @@
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración local del editor
+.vscode/
+
+# Carpetas de compilación o salidas generadas
+bin/
+out/
+target/
+*.log
